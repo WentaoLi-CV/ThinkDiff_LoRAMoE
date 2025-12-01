@@ -1,0 +1,6 @@
+[submodule "ThinkDiff-"]
+	path = ThinkDiff-
+	url = https://github.com/WentaoLi-CV/ThinkDiff-
+[submodule "LoRAMoE"]
+	path = LoRAMoE
+	url = https://github.com/WentaoLi-CV/LoRAMoE
